@@ -1,0 +1,16 @@
+{
+  "name": "Cagnacci Tuoi",
+  "short_name": "Cagnacci Tuoi",
+  "description": "Telecomando per il gioco Cagnacci Tuoi",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1450",
+  "theme_color": "#0a1450",
+  "icons": [
+    { "src": "icona-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
